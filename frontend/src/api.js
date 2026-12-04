@@ -1,5 +1,5 @@
-const CATALOGO = 'http://localhost:8081/api/v1';
-const PEDIDOS = 'http://localhost:8082/api/v1';
+const CATALOGO = 'http://18.234.45.82:8081/api/v1';   // EC2 ec2-catalogo
+const PEDIDOS = 'http://44.220.131.57:8082/api/v1';   // EC2 ec2-pedidos
 
 async function peticion(url, opciones = {}) {
   const res = await fetch(url, opciones);
